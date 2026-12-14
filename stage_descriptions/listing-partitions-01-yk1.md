@@ -18,7 +18,7 @@ Your `ApiVersions` response should now include two entries in the `api_keys` arr
 Here's an example of what your updated response might look like:
 
 ```bash
-00 00 00 1d  // message_size:      29 bytes
+00 00 00 1a  // message_size:      26 bytes
 ab cd ef 12  // correlation_id:    (matches request)
 00 00        // error_code:        0 (no error)
 03           // api_keys array:    2 elements (compact array encoding)
@@ -45,7 +45,7 @@ $ ./your_program.sh /tmp/server.properties
 It will then connect to your server on port `9092` and send a valid `ApiVersions` (v4) request:
 
 ```
-$ echo -n "0000001a0012000467890abc00096b61666b612d636c69000a6b61666b612d636c6904302e3100" | xxd -r -p | nc localhost 9092 | hexdump -C
+$ echo -n "000000230012000467890abc00096b61666b612d636c69000a6b61666b612d636c6904302e3100" | xxd -r -p | nc localhost 9092 | hexdump -C
 ```
 
 The tester will validate that:
