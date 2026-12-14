@@ -54,7 +54,7 @@ For this stage, the tester will send requests for topics with a single partition
 Here's an example response for a topic named `"foo"` with one partition:
 
 ```
-00 00 00 4a  // message_size:                 74 bytes
+00 00 00 45  // message_size:                 69 bytes
 ab cd ef 12  // correlation_id:               (matches request)
 00           // TAG_BUFFER:                   empty (response header v1)
 00 00 00 00  // throttle_time_ms:             0

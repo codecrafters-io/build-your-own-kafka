@@ -59,13 +59,13 @@ $ ./your_program.sh
 It will then connect to your server on port `9092` and send a valid `ApiVersions` (v4) request:
 
 ```
-$ echo -n "0000001a0012000467890abc00096b61666b612d636c69000a6b61666b612d636c6904302e3100" | xxd -r -p | nc localhost 9092 | hexdump -C
+$ echo -n "000000230012000467890abc00096b61666b612d636c69000a6b61666b612d636c6904302e3100" | xxd -r -p | nc localhost 9092 | hexdump -C
 ```
 
 Here's what the request looks like:
 
 ```java
-00 00 00 1a  // message_size:        26
+00 00 00 23  // message_size:        35
 00 12        // request_api_key:     18 (ApiVersions)
 00 04        // request_api_version: 4
 67 89 0a bc  // correlation_id:      1737034428

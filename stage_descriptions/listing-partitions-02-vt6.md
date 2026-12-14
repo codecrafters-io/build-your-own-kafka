@@ -73,7 +73,7 @@ For this stage, you should treat all topics as unknown. For an unknown topic, yo
 Here's an example of what your response might look like for a topic named `"foo"`:
 
 ```java
-00 00 00 2f  // message_size:                 47 bytes
+00 00 00 29  // message_size:                 41 bytes
 ab cd ef 12  // correlation_id:               (matches request)
 00           // TAG_BUFFER:                   empty (response header v1)
 00 00 00 00  // throttle_time_ms:             0
